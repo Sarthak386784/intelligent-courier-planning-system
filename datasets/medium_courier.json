@@ -1,0 +1,942 @@
+{
+  "dataset_name": "medium_courier",
+  "vehicle_capacity": 90,
+  "depot_id": "D0",
+  "nodes": [
+    {
+      "node_id": "D0",
+      "name": "Central Hub",
+      "x": 50.0,
+      "y": 50.0,
+      "is_depot": true
+    },
+    {
+      "node_id": "N1",
+      "name": "Zone-01",
+      "x": 15.72,
+      "y": 50.23,
+      "is_depot": false
+    },
+    {
+      "node_id": "N2",
+      "name": "Zone-02",
+      "x": 51.06,
+      "y": 82.4,
+      "is_depot": false
+    },
+    {
+      "node_id": "N3",
+      "name": "Zone-03",
+      "x": 14.24,
+      "y": 25.1,
+      "is_depot": false
+    },
+    {
+      "node_id": "N4",
+      "name": "Zone-04",
+      "x": 59.09,
+      "y": 55.09,
+      "is_depot": false
+    },
+    {
+      "node_id": "N5",
+      "name": "Zone-05",
+      "x": 75.5,
+      "y": 54.3,
+      "is_depot": false
+    },
+    {
+      "node_id": "N6",
+      "name": "Zone-06",
+      "x": 70.75,
+      "y": 74.13,
+      "is_depot": false
+    },
+    {
+      "node_id": "N7",
+      "name": "Zone-07",
+      "x": 72.59,
+      "y": 57.79,
+      "is_depot": false
+    },
+    {
+      "node_id": "N8",
+      "name": "Zone-08",
+      "x": 26.59,
+      "y": 60.28,
+      "is_depot": false
+    },
+    {
+      "node_id": "N9",
+      "name": "Zone-09",
+      "x": 14.97,
+      "y": 78.51,
+      "is_depot": false
+    },
+    {
+      "node_id": "N10",
+      "name": "Zone-10",
+      "x": 45.47,
+      "y": 78.33,
+      "is_depot": false
+    },
+    {
+      "node_id": "N11",
+      "name": "Zone-11",
+      "x": 66.67,
+      "y": 66.15,
+      "is_depot": false
+    },
+    {
+      "node_id": "N12",
+      "name": "Zone-12",
+      "x": 23.92,
+      "y": 27.64,
+      "is_depot": false
+    },
+    {
+      "node_id": "N13",
+      "name": "Zone-13",
+      "x": 93.19,
+      "y": 88.64,
+      "is_depot": false
+    },
+    {
+      "node_id": "N14",
+      "name": "Zone-14",
+      "x": 77.46,
+      "y": 94.97,
+      "is_depot": false
+    },
+    {
+      "node_id": "N15",
+      "name": "Zone-15",
+      "x": 51.22,
+      "y": 11.87,
+      "is_depot": false
+    },
+    {
+      "node_id": "N16",
+      "name": "Zone-16",
+      "x": 35.64,
+      "y": 55.17,
+      "is_depot": false
+    },
+    {
+      "node_id": "N17",
+      "name": "Zone-17",
+      "x": 31.29,
+      "y": 46.17,
+      "is_depot": false
+    },
+    {
+      "node_id": "N18",
+      "name": "Zone-18",
+      "x": 83.88,
+      "y": 68.36,
+      "is_depot": false
+    },
+    {
+      "node_id": "N19",
+      "name": "Zone-19",
+      "x": 56.97,
+      "y": 7.23,
+      "is_depot": false
+    },
+    {
+      "node_id": "N20",
+      "name": "Zone-20",
+      "x": 68.98,
+      "y": 37.72,
+      "is_depot": false
+    },
+    {
+      "node_id": "N21",
+      "name": "Zone-21",
+      "x": 43.0,
+      "y": 40.89,
+      "is_depot": false
+    },
+    {
+      "node_id": "N22",
+      "name": "Zone-22",
+      "x": 57.71,
+      "y": 49.86,
+      "is_depot": false
+    },
+    {
+      "node_id": "N23",
+      "name": "Zone-23",
+      "x": 15.48,
+      "y": 50.57,
+      "is_depot": false
+    },
+    {
+      "node_id": "N24",
+      "name": "Zone-24",
+      "x": 72.51,
+      "y": 59.01,
+      "is_depot": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "D0",
+      "target": "N20",
+      "distance": 27.49,
+      "bidirectional": true
+    },
+    {
+      "source": "D0",
+      "target": "N22",
+      "distance": 8.98,
+      "bidirectional": true
+    },
+    {
+      "source": "D0",
+      "target": "N16",
+      "distance": 17.85,
+      "bidirectional": true
+    },
+    {
+      "source": "D0",
+      "target": "N4",
+      "distance": 13.62,
+      "bidirectional": true
+    },
+    {
+      "source": "D0",
+      "target": "N21",
+      "distance": 15.22,
+      "bidirectional": true
+    },
+    {
+      "source": "N1",
+      "target": "N10",
+      "distance": 43.31,
+      "bidirectional": true
+    },
+    {
+      "source": "N1",
+      "target": "N21",
+      "distance": 36.63,
+      "bidirectional": true
+    },
+    {
+      "source": "N1",
+      "target": "N23",
+      "distance": 1.0,
+      "bidirectional": true
+    },
+    {
+      "source": "N1",
+      "target": "N9",
+      "distance": 35.42,
+      "bidirectional": true
+    },
+    {
+      "source": "N1",
+      "target": "N8",
+      "distance": 17.55,
+      "bidirectional": true
+    },
+    {
+      "source": "N1",
+      "target": "N17",
+      "distance": 20.93,
+      "bidirectional": true
+    },
+    {
+      "source": "N1",
+      "target": "N16",
+      "distance": 22.77,
+      "bidirectional": true
+    },
+    {
+      "source": "N1",
+      "target": "N3",
+      "distance": 26.47,
+      "bidirectional": true
+    },
+    {
+      "source": "N1",
+      "target": "N12",
+      "distance": 26.46,
+      "bidirectional": true
+    },
+    {
+      "source": "N2",
+      "target": "N6",
+      "distance": 24.35,
+      "bidirectional": true
+    },
+    {
+      "source": "N2",
+      "target": "N10",
+      "distance": 7.35,
+      "bidirectional": true
+    },
+    {
+      "source": "N2",
+      "target": "N11",
+      "distance": 25.47,
+      "bidirectional": true
+    },
+    {
+      "source": "N2",
+      "target": "N14",
+      "distance": 38.87,
+      "bidirectional": true
+    },
+    {
+      "source": "N3",
+      "target": "N23",
+      "distance": 29.75,
+      "bidirectional": true
+    },
+    {
+      "source": "N3",
+      "target": "N12",
+      "distance": 12.13,
+      "bidirectional": true
+    },
+    {
+      "source": "N4",
+      "target": "N11",
+      "distance": 16.34,
+      "bidirectional": true
+    },
+    {
+      "source": "N4",
+      "target": "N10",
+      "distance": 32.05,
+      "bidirectional": true
+    },
+    {
+      "source": "N4",
+      "target": "N7",
+      "distance": 17.21,
+      "bidirectional": true
+    },
+    {
+      "source": "N4",
+      "target": "N20",
+      "distance": 23.15,
+      "bidirectional": true
+    },
+    {
+      "source": "N4",
+      "target": "N22",
+      "distance": 7.18,
+      "bidirectional": true
+    },
+    {
+      "source": "N4",
+      "target": "N24",
+      "distance": 14.7,
+      "bidirectional": true
+    },
+    {
+      "source": "N5",
+      "target": "N10",
+      "distance": 49.98,
+      "bidirectional": true
+    },
+    {
+      "source": "N5",
+      "target": "N18",
+      "distance": 19.51,
+      "bidirectional": true
+    },
+    {
+      "source": "N5",
+      "target": "N7",
+      "distance": 4.96,
+      "bidirectional": true
+    },
+    {
+      "source": "N5",
+      "target": "N20",
+      "distance": 21.19,
+      "bidirectional": true
+    },
+    {
+      "source": "N5",
+      "target": "N24",
+      "distance": 6.02,
+      "bidirectional": true
+    },
+    {
+      "source": "N6",
+      "target": "N7",
+      "distance": 20.68,
+      "bidirectional": true
+    },
+    {
+      "source": "N6",
+      "target": "N13",
+      "distance": 29.79,
+      "bidirectional": true
+    },
+    {
+      "source": "N6",
+      "target": "N11",
+      "distance": 11.02,
+      "bidirectional": true
+    },
+    {
+      "source": "N6",
+      "target": "N24",
+      "distance": 17.89,
+      "bidirectional": true
+    },
+    {
+      "source": "N6",
+      "target": "N14",
+      "distance": 23.21,
+      "bidirectional": true
+    },
+    {
+      "source": "N7",
+      "target": "N14",
+      "distance": 45.92,
+      "bidirectional": true
+    },
+    {
+      "source": "N7",
+      "target": "N24",
+      "distance": 1.42,
+      "bidirectional": true
+    },
+    {
+      "source": "N7",
+      "target": "N18",
+      "distance": 19.27,
+      "bidirectional": true
+    },
+    {
+      "source": "N7",
+      "target": "N22",
+      "distance": 18.6,
+      "bidirectional": true
+    },
+    {
+      "source": "N8",
+      "target": "N23",
+      "distance": 19.06,
+      "bidirectional": true
+    },
+    {
+      "source": "N8",
+      "target": "N16",
+      "distance": 12.5,
+      "bidirectional": true
+    },
+    {
+      "source": "N8",
+      "target": "N17",
+      "distance": 16.28,
+      "bidirectional": true
+    },
+    {
+      "source": "N9",
+      "target": "N23",
+      "distance": 37.38,
+      "bidirectional": true
+    },
+    {
+      "source": "N9",
+      "target": "N10",
+      "distance": 32.7,
+      "bidirectional": true
+    },
+    {
+      "source": "N10",
+      "target": "N16",
+      "distance": 33.47,
+      "bidirectional": true
+    },
+    {
+      "source": "N11",
+      "target": "N24",
+      "distance": 11.0,
+      "bidirectional": true
+    },
+    {
+      "source": "N11",
+      "target": "N13",
+      "distance": 43.93,
+      "bidirectional": true
+    },
+    {
+      "source": "N12",
+      "target": "N17",
+      "distance": 26.41,
+      "bidirectional": true
+    },
+    {
+      "source": "N12",
+      "target": "N21",
+      "distance": 27.64,
+      "bidirectional": true
+    },
+    {
+      "source": "N12",
+      "target": "N19",
+      "distance": 50.9,
+      "bidirectional": true
+    },
+    {
+      "source": "N13",
+      "target": "N14",
+      "distance": 18.86,
+      "bidirectional": true
+    },
+    {
+      "source": "N13",
+      "target": "N18",
+      "distance": 26.5,
+      "bidirectional": true
+    },
+    {
+      "source": "N14",
+      "target": "N18",
+      "distance": 30.17,
+      "bidirectional": true
+    },
+    {
+      "source": "N15",
+      "target": "N21",
+      "distance": 34.46,
+      "bidirectional": true
+    },
+    {
+      "source": "N15",
+      "target": "N19",
+      "distance": 9.68,
+      "bidirectional": true
+    },
+    {
+      "source": "N15",
+      "target": "N20",
+      "distance": 37.48,
+      "bidirectional": true
+    },
+    {
+      "source": "N16",
+      "target": "N17",
+      "distance": 12.43,
+      "bidirectional": true
+    },
+    {
+      "source": "N16",
+      "target": "N21",
+      "distance": 21.12,
+      "bidirectional": true
+    },
+    {
+      "source": "N16",
+      "target": "N23",
+      "distance": 24.97,
+      "bidirectional": true
+    },
+    {
+      "source": "N17",
+      "target": "N21",
+      "distance": 16.16,
+      "bidirectional": true
+    },
+    {
+      "source": "N17",
+      "target": "N23",
+      "distance": 19.42,
+      "bidirectional": true
+    },
+    {
+      "source": "N18",
+      "target": "N24",
+      "distance": 18.38,
+      "bidirectional": true
+    },
+    {
+      "source": "N19",
+      "target": "N21",
+      "distance": 45.59,
+      "bidirectional": true
+    },
+    {
+      "source": "N19",
+      "target": "N20",
+      "distance": 37.09,
+      "bidirectional": true
+    },
+    {
+      "source": "N20",
+      "target": "N22",
+      "distance": 18.32,
+      "bidirectional": true
+    }
+  ],
+  "parcels": [
+    {
+      "parcel_id": "P001",
+      "destination": "N12",
+      "weight": 14,
+      "value": 217,
+      "priority": 1,
+      "deadline_hours": 2.6,
+      "description": "Legal Docs"
+    },
+    {
+      "parcel_id": "P002",
+      "destination": "N24",
+      "weight": 5,
+      "value": 157,
+      "priority": 2,
+      "deadline_hours": 7.2,
+      "description": "Auto Parts"
+    },
+    {
+      "parcel_id": "P003",
+      "destination": "N4",
+      "weight": 2,
+      "value": 74,
+      "priority": 3,
+      "deadline_hours": 9.1,
+      "description": "Medical Kit"
+    },
+    {
+      "parcel_id": "P004",
+      "destination": "N11",
+      "weight": 5,
+      "value": 95,
+      "priority": 3,
+      "deadline_hours": 13.0,
+      "description": "Legal Docs"
+    },
+    {
+      "parcel_id": "P005",
+      "destination": "N4",
+      "weight": 7,
+      "value": 116,
+      "priority": 2,
+      "deadline_hours": 5.6,
+      "description": "Auto Parts"
+    },
+    {
+      "parcel_id": "P006",
+      "destination": "N20",
+      "weight": 6,
+      "value": 169,
+      "priority": 1,
+      "deadline_hours": 1.8,
+      "description": "Medical Kit"
+    },
+    {
+      "parcel_id": "P007",
+      "destination": "N17",
+      "weight": 15,
+      "value": 169,
+      "priority": 4,
+      "deadline_hours": 35.6,
+      "description": "Lab Sample"
+    },
+    {
+      "parcel_id": "P008",
+      "destination": "N10",
+      "weight": 1,
+      "value": 81,
+      "priority": 2,
+      "deadline_hours": 5.4,
+      "description": "Electronics"
+    },
+    {
+      "parcel_id": "P009",
+      "destination": "N24",
+      "weight": 4,
+      "value": 124,
+      "priority": 2,
+      "deadline_hours": 6.3,
+      "description": "Electronics"
+    },
+    {
+      "parcel_id": "P010",
+      "destination": "N14",
+      "weight": 11,
+      "value": 209,
+      "priority": 1,
+      "deadline_hours": 1.8,
+      "description": "Legal Docs"
+    },
+    {
+      "parcel_id": "P011",
+      "destination": "N1",
+      "weight": 3,
+      "value": 106,
+      "priority": 2,
+      "deadline_hours": 5.0,
+      "description": "Fresh Produce"
+    },
+    {
+      "parcel_id": "P012",
+      "destination": "N5",
+      "weight": 7,
+      "value": 117,
+      "priority": 4,
+      "deadline_hours": 26.8,
+      "description": "Electronics"
+    },
+    {
+      "parcel_id": "P013",
+      "destination": "N17",
+      "weight": 5,
+      "value": 108,
+      "priority": 4,
+      "deadline_hours": 26.3,
+      "description": "Retail Order"
+    },
+    {
+      "parcel_id": "P014",
+      "destination": "N24",
+      "weight": 4,
+      "value": 145,
+      "priority": 1,
+      "deadline_hours": 3.6,
+      "description": "Fresh Produce"
+    },
+    {
+      "parcel_id": "P015",
+      "destination": "N12",
+      "weight": 14,
+      "value": 206,
+      "priority": 3,
+      "deadline_hours": 12.5,
+      "description": "Office Supply"
+    },
+    {
+      "parcel_id": "P016",
+      "destination": "N14",
+      "weight": 4,
+      "value": 101,
+      "priority": 3,
+      "deadline_hours": 14.3,
+      "description": "Legal Docs"
+    },
+    {
+      "parcel_id": "P017",
+      "destination": "N6",
+      "weight": 7,
+      "value": 135,
+      "priority": 2,
+      "deadline_hours": 5.4,
+      "description": "Electronics"
+    },
+    {
+      "parcel_id": "P018",
+      "destination": "N7",
+      "weight": 15,
+      "value": 196,
+      "priority": 2,
+      "deadline_hours": 5.1,
+      "description": "Lab Sample"
+    },
+    {
+      "parcel_id": "P019",
+      "destination": "N4",
+      "weight": 11,
+      "value": 167,
+      "priority": 3,
+      "deadline_hours": 15.7,
+      "description": "Electronics"
+    },
+    {
+      "parcel_id": "P020",
+      "destination": "N10",
+      "weight": 11,
+      "value": 203,
+      "priority": 1,
+      "deadline_hours": 2.5,
+      "description": "Lab Sample"
+    },
+    {
+      "parcel_id": "P021",
+      "destination": "N12",
+      "weight": 1,
+      "value": 69,
+      "priority": 3,
+      "deadline_hours": 9.5,
+      "description": "Legal Docs"
+    },
+    {
+      "parcel_id": "P022",
+      "destination": "N1",
+      "weight": 2,
+      "value": 93,
+      "priority": 3,
+      "deadline_hours": 9.2,
+      "description": "Retail Order"
+    },
+    {
+      "parcel_id": "P023",
+      "destination": "N4",
+      "weight": 2,
+      "value": 118,
+      "priority": 1,
+      "deadline_hours": 2.3,
+      "description": "Electronics"
+    },
+    {
+      "parcel_id": "P024",
+      "destination": "N8",
+      "weight": 2,
+      "value": 107,
+      "priority": 2,
+      "deadline_hours": 6.6,
+      "description": "Retail Order"
+    },
+    {
+      "parcel_id": "P025",
+      "destination": "N9",
+      "weight": 2,
+      "value": 80,
+      "priority": 3,
+      "deadline_hours": 8.7,
+      "description": "Auto Parts"
+    },
+    {
+      "parcel_id": "P026",
+      "destination": "N11",
+      "weight": 11,
+      "value": 254,
+      "priority": 1,
+      "deadline_hours": 2.6,
+      "description": "Legal Docs"
+    },
+    {
+      "parcel_id": "P027",
+      "destination": "N13",
+      "weight": 6,
+      "value": 179,
+      "priority": 1,
+      "deadline_hours": 2.7,
+      "description": "Auto Parts"
+    },
+    {
+      "parcel_id": "P028",
+      "destination": "N9",
+      "weight": 14,
+      "value": 213,
+      "priority": 1,
+      "deadline_hours": 3.4,
+      "description": "Office Supply"
+    },
+    {
+      "parcel_id": "P029",
+      "destination": "N10",
+      "weight": 13,
+      "value": 184,
+      "priority": 2,
+      "deadline_hours": 5.1,
+      "description": "Office Supply"
+    },
+    {
+      "parcel_id": "P030",
+      "destination": "N22",
+      "weight": 2,
+      "value": 91,
+      "priority": 3,
+      "deadline_hours": 10.6,
+      "description": "Auto Parts"
+    },
+    {
+      "parcel_id": "P031",
+      "destination": "N5",
+      "weight": 5,
+      "value": 147,
+      "priority": 2,
+      "deadline_hours": 4.2,
+      "description": "Retail Order"
+    },
+    {
+      "parcel_id": "P032",
+      "destination": "N2",
+      "weight": 8,
+      "value": 145,
+      "priority": 3,
+      "deadline_hours": 14.4,
+      "description": "Auto Parts"
+    },
+    {
+      "parcel_id": "P033",
+      "destination": "N9",
+      "weight": 13,
+      "value": 252,
+      "priority": 3,
+      "deadline_hours": 10.6,
+      "description": "Retail Order"
+    },
+    {
+      "parcel_id": "P034",
+      "destination": "N7",
+      "weight": 6,
+      "value": 157,
+      "priority": 1,
+      "deadline_hours": 3.2,
+      "description": "Legal Docs"
+    },
+    {
+      "parcel_id": "P035",
+      "destination": "N9",
+      "weight": 3,
+      "value": 68,
+      "priority": 3,
+      "deadline_hours": 12.2,
+      "description": "Fresh Produce"
+    },
+    {
+      "parcel_id": "P036",
+      "destination": "N12",
+      "weight": 8,
+      "value": 191,
+      "priority": 1,
+      "deadline_hours": 2.9,
+      "description": "Retail Order"
+    },
+    {
+      "parcel_id": "P037",
+      "destination": "N16",
+      "weight": 8,
+      "value": 121,
+      "priority": 3,
+      "deadline_hours": 14.7,
+      "description": "Retail Order"
+    },
+    {
+      "parcel_id": "P038",
+      "destination": "N19",
+      "weight": 7,
+      "value": 149,
+      "priority": 2,
+      "deadline_hours": 4.8,
+      "description": "Medical Kit"
+    },
+    {
+      "parcel_id": "P039",
+      "destination": "N20",
+      "weight": 9,
+      "value": 146,
+      "priority": 4,
+      "deadline_hours": 26.2,
+      "description": "Electronics"
+    },
+    {
+      "parcel_id": "P040",
+      "destination": "N18",
+      "weight": 6,
+      "value": 85,
+      "priority": 4,
+      "deadline_hours": 29.2,
+      "description": "Legal Docs"
+    }
+  ]
+}

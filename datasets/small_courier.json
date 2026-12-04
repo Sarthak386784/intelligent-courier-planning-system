@@ -1,0 +1,122 @@
+{
+  "dataset_name": "small_courier",
+  "vehicle_capacity": 25,
+  "depot_id": "D0",
+  "nodes": [
+    { "node_id": "D0", "name": "Central Depot", "x": 50.0, "y": 50.0, "is_depot": true },
+    { "node_id": "N1", "name": "Northgate Plaza", "x": 44.0, "y": 76.0, "is_depot": false },
+    { "node_id": "N2", "name": "Tech Park East", "x": 78.0, "y": 72.0, "is_depot": false },
+    { "node_id": "N3", "name": "Harbor District", "x": 85.0, "y": 36.0, "is_depot": false },
+    { "node_id": "N4", "name": "University Quarter", "x": 58.0, "y": 18.0, "is_depot": false },
+    { "node_id": "N5", "name": "Westside Market", "x": 22.0, "y": 28.0, "is_depot": false },
+    { "node_id": "N6", "name": "Midtown Medical", "x": 18.0, "y": 64.0, "is_depot": false },
+    { "node_id": "N7", "name": "Airport Logistics", "x": 66.0, "y": 88.0, "is_depot": false }
+  ],
+  "edges": [
+    { "source": "D0", "target": "N1", "distance": 4.2, "bidirectional": true },
+    { "source": "D0", "target": "N3", "distance": 7.5, "bidirectional": true },
+    { "source": "D0", "target": "N4", "distance": 5.1, "bidirectional": true },
+    { "source": "D0", "target": "N5", "distance": 5.8, "bidirectional": true },
+    { "source": "D0", "target": "N6", "distance": 6.4, "bidirectional": true },
+    { "source": "N1", "target": "N2", "distance": 4.8, "bidirectional": true },
+    { "source": "N1", "target": "N6", "distance": 4.5, "bidirectional": true },
+    { "source": "N1", "target": "N7", "distance": 3.9, "bidirectional": true },
+    { "source": "N2", "target": "N7", "distance": 3.4, "bidirectional": true },
+    { "source": "N2", "target": "N3", "distance": 5.6, "bidirectional": true },
+    { "source": "N3", "target": "N4", "distance": 4.9, "bidirectional": true },
+    { "source": "N4", "target": "N5", "distance": 6.2, "bidirectional": true },
+    { "source": "N5", "target": "N6", "distance": 5.3, "bidirectional": true }
+  ],
+  "parcels": [
+    {
+      "parcel_id": "P001",
+      "destination": "N2",
+      "weight": 6,
+      "value": 95,
+      "priority": 1,
+      "deadline_hours": 2.0,
+      "description": "Server Rack Module"
+    },
+    {
+      "parcel_id": "P002",
+      "destination": "N6",
+      "weight": 4,
+      "value": 85,
+      "priority": 1,
+      "deadline_hours": 1.5,
+      "description": "Cold-Chain Vaccine Kit"
+    },
+    {
+      "parcel_id": "P003",
+      "destination": "N3",
+      "weight": 8,
+      "value": 90,
+      "priority": 2,
+      "deadline_hours": 4.5,
+      "description": "Marine Sensor Pack"
+    },
+    {
+      "parcel_id": "P004",
+      "destination": "N5",
+      "weight": 5,
+      "value": 60,
+      "priority": 3,
+      "deadline_hours": 8.0,
+      "description": "Artisan Bakery Crate"
+    },
+    {
+      "parcel_id": "P005",
+      "destination": "N4",
+      "weight": 7,
+      "value": 82,
+      "priority": 2,
+      "deadline_hours": 3.5,
+      "description": "Lab Microscope Optics"
+    },
+    {
+      "parcel_id": "P006",
+      "destination": "N7",
+      "weight": 9,
+      "value": 110,
+      "priority": 1,
+      "deadline_hours": 2.5,
+      "description": "Avionics Spare Unit"
+    },
+    {
+      "parcel_id": "P007",
+      "destination": "N1",
+      "weight": 3,
+      "value": 45,
+      "priority": 3,
+      "deadline_hours": 10.0,
+      "description": "Retail POS Terminal"
+    },
+    {
+      "parcel_id": "P008",
+      "destination": "N6",
+      "weight": 5,
+      "value": 72,
+      "priority": 2,
+      "deadline_hours": 5.0,
+      "description": "Surgical Sutures Box"
+    },
+    {
+      "parcel_id": "P009",
+      "destination": "N4",
+      "weight": 6,
+      "value": 40,
+      "priority": 4,
+      "deadline_hours": 20.0,
+      "description": "Textbook Archive"
+    },
+    {
+      "parcel_id": "P010",
+      "destination": "N3",
+      "weight": 2,
+      "value": 38,
+      "priority": 3,
+      "deadline_hours": 6.5,
+      "description": "Customs Manifest Folder"
+    }
+  ]
+}

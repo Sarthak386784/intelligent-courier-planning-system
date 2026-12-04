@@ -1,0 +1,6 @@
+# Core algorithms (Merge Sort, Quick Sort, Insertion Sort, 0/1 Knapsack DP,
+# Dijkstra, Nearest-Neighbor TSP, 2-Opt) use Python standard library only.
+# Optional visualization dependencies for charts & trace screenshot generation:
+matplotlib>=3.7.0
+numpy>=1.24.0
+Pillow>=10.0.0
