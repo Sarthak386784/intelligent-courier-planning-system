@@ -49,7 +49,13 @@ intelligent-courier-capstone/
 python -m unittest discover -s tests -v
 ```
 
-### 3. Run the Courier Planner on the Reference Dataset
+### 3. Launch the Interactive Browser Dashboard
+```bash
+python web_app.py
+```
+This opens `http://127.0.0.1:8000` in your default browser with an interactive city route map, parcel table, DP table snapshot, and Phase 4 benchmark tables (pure Python standard library, no extra web framework needed).
+
+### 4. Run the Courier Planner CLI on the Reference Dataset
 ```bash
 python main.py --show-dp-table
 ```

@@ -139,6 +139,15 @@ class TestEndToEndIntegration(unittest.TestCase):
         for p in plan.packing_result.selected_parcels:
             self.assertIn(p.destination, plan.route_result.stop_sequence)
 
+    def test_web_payload_builder(self) -> None:
+        from web_app import build_plan_payload
+
+        payload = build_plan_payload("small_courier.json", None, "merge_sort", True)
+        self.assertEqual(payload["dataset_name"], "small_courier")
+        self.assertEqual(payload["packing"]["total_value"], 395)
+        self.assertEqual(payload["route"]["stop_sequence"][0], "D0")
+        self.assertEqual(payload["route"]["stop_sequence"][-1], "D0")
+
 
 if __name__ == "__main__":
     unittest.main()
